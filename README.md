@@ -243,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/aayushaskandani/Leetcode-Daily/tree/master/0002-add-two-numbers) |
 | [0025-reverse-nodes-in-k-group](https://github.com/aayushaskandani/Leetcode-Daily/tree/master/0025-reverse-nodes-in-k-group) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/aayushaskandani/Leetcode-Daily/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/aayushaskandani/Leetcode-Daily/tree/master/0116-populating-next-right-pointers-in-each-node) |
@@ -350,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/aayushaskandani/Leetcode-Daily/tree/master/0002-add-two-numbers) |
 | [0025-reverse-nodes-in-k-group](https://github.com/aayushaskandani/Leetcode-Daily/tree/master/0025-reverse-nodes-in-k-group) |
 ## Greedy
 |  |
@@ -379,6 +381,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/aayushaskandani/Leetcode-Daily/tree/master/0002-add-two-numbers) |
 | [0973-k-closest-points-to-origin](https://github.com/aayushaskandani/Leetcode-Daily/tree/master/0973-k-closest-points-to-origin) |
 ## Geometry
 |  |
